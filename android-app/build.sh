@@ -8,7 +8,8 @@ mkdir -p www out
 cp "$ROOT/index.html" www/
 
 # questi file sono facoltativi per l'app: si copiano solo se esistono nel repo
-for f in manifest.webmanifest favicon.ico sw.js; do
+# (body.js contiene la mappa muscolare: se index.html lo richiama deve stare qui)
+for f in manifest.webmanifest favicon.ico sw.js body.js; do
   if [ -f "$ROOT/$f" ]; then cp "$ROOT/$f" www/; else echo "Nota: $f non trovato, salto"; fi
 done
 
