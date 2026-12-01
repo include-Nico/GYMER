@@ -772,5 +772,6 @@ document.addEventListener("change",e=>{const i=e.target;if(i.id==="sv"){save();b
 render();aupd();
 if("serviceWorker"in navigator&&location.protocol==="https:"&&!NATIVE){navigator.serviceWorker.addEventListener("message",e=>{const m=e.data||{};if(m.type==="TS")applyRemote(m)});window.addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").then(()=>navigator.serviceWorker.ready).then(()=>swp({type:"TG"})).catch(()=>{}))}
 </script>
+  <script src="body.js"></script>
 </body>
 </html>
